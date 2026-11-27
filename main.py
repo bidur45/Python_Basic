@@ -20,11 +20,28 @@
   
 
 #Exercise no 3
-height = float(input("Enter your height in m: "))
-weight = float(input("Enter your weight in kg: "))
+# height = float(input("Enter your height in m: "))
+# weight = float(input("Enter your weight in kg: "))
 
 
-BMI = weight / (height ** 2)
+# BMI = weight / (height ** 2)
 
-print(f"Your BMI is: {BMI:.2f}")
+# print(f"Your BMI is: {BMI:.2f}") 
   
+
+
+#Exercise no 4 functions
+
+def print_highest_mark(marks):
+    print((max(marks)))
+
+
+def highest_mark(marks):
+    return max(marks)
+
+
+marks = [45,34.75,67]
+
+print_highest_mark(marks)
+returnvalue = highest_mark(marks)
+print(returnvalue)
